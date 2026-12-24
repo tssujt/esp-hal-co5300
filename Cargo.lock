@@ -642,7 +642,7 @@ dependencies = [
 
 [[package]]
 name = "esp-hal-co5300"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "embedded-graphics",
  "esp-backtrace",

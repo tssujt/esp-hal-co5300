@@ -18,7 +18,7 @@ Offsets come from the linked official implementations; all use a row offset of 0
 
 ```toml
 [dependencies]
-esp-hal-co5300 = { version = "0.1", features = ["embedded-graphics"] }
+esp-hal-co5300 = { version = "0.2", features = ["embedded-graphics"] }
 ```
 
 Create an `SpiDma<'_, Blocking>` (`Spi::new(...).with_dma(DMA_CH0)`), two equal-size DMA TX buffers in internal RAM, a small DMA RX buffer, and a reset `Output` using the wiring below. See [examples/waveshare.rs](examples/waveshare.rs) for a complete application. Omit `embedded-graphics` if you only need the base API.
