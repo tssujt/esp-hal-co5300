@@ -12,6 +12,10 @@ jobs:
   publish:
     name: Publish to crates.io
     runs-on: ubuntu-latest
+    env:
+      # The repository root pins the `esp` toolchain via rust-toolchain.toml,
+      # which is only installed for target builds.
+      RUSTUP_TOOLCHAIN: stable
     permissions:
       contents: read
       id-token: write
